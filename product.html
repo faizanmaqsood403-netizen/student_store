@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Product</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+<div class="hero">
+
+<h1>{{product['title']}}</h1>
+
+<span class="badge">{{product['category']}}</span>
+
+<p>{{product['description']}}</p>
+
+{% if product['filename'] %}
+<a class="btn" href="/download/{{product['filename']}}">
+Download
+</a>
+{% endif %}
+
+</div>
+
+</body>
+</html>

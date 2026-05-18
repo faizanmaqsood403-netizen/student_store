@@ -1,0 +1,29 @@
+<link rel="stylesheet" href="/static/style.css">
+
+<h1 class="hero">PAYMENT</h1>
+
+<h2 class="hero">Total: {{total}}</h2>
+
+<div class="card">
+
+<form method="POST" action="/confirm_payment">
+
+<label>
+<input type="radio" name="method" value="COD" checked>
+Cash On Delivery
+</label>
+
+<br><br>
+
+<label>
+<input type="radio" name="method" value="Card">
+Card (Mock)
+</label>
+
+<br><br>
+
+<button class="btn">Confirm Payment</button>
+
+</form>
+
+</div>

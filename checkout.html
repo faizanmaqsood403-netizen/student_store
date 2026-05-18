@@ -1,0 +1,16 @@
+<link rel="stylesheet" href="/static/style.css">
+
+<h1 class="hero">CHECKOUT</h1>
+
+{% for p in products %}
+<div class="card">
+<h3>{{p['title']}}</h3>
+<p>Rs {{p['price']}}</p>
+</div>
+{% endfor %}
+
+<h2 class="hero">TOTAL: {{total}}</h2>
+
+<form method="POST" action="/place_order">
+<button class="btn">PLACE ORDER</button>
+</form>

@@ -1,0 +1,21 @@
+<link rel="stylesheet" href="/static/style.css">
+
+<h1 class="hero">ADMIN PANEL</h1>
+
+<form method="POST" action="/add_product">
+
+<input name="title" placeholder="title">
+<input name="desc" placeholder="desc">
+<input name="price" placeholder="price">
+<input name="category" placeholder="category">
+
+<button class="btn">ADD PRODUCT</button>
+
+</form>
+
+{% for p in products %}
+<div class="card">
+<h3>{{p['title']}}</h3>
+<p>{{p['price']}}</p>
+</div>
+{% endfor %}

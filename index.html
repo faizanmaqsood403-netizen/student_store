@@ -1,0 +1,17 @@
+<link rel="stylesheet" href="/static/style.css">
+
+<h1 class="hero">STUDENT STORE</h1>
+
+<a href="/cart" class="btn">Cart</a>
+<a href="/login" class="btn">Login</a>
+<a href="/signup" class="btn">Signup</a>
+
+{% for p in products %}
+<div class="card">
+<h3>{{p['title']}}</h3>
+<p>{{p['description']}}</p>
+<p>Rs {{p['price']}}</p>
+
+<a class="btn" href="/add/{{p['id']}}">Add To Cart</a>
+</div>
+{% endfor %}

@@ -1,0 +1,18 @@
+<link rel="stylesheet" href="/static/style.css">
+
+<h1 class="hero">CART</h1>
+
+{% for p in products %}
+<div class="card">
+<h3>{{p['title']}}</h3>
+<p>Rs {{p['price']}}</p>
+
+<a class="btn" href="/remove/{{p['id']}}">Remove</a>
+</div>
+{% endfor %}
+
+<h2 class="hero">TOTAL: {{total}}</h2>
+
+<a class="btn" href="/checkout">Checkout</a>
+<a class="btn" href="/checkout">Checkout</a>
+<a class="btn" href="/payment">Payment</a>
